@@ -4,6 +4,5 @@
 ![](https://github.com/InjuMichorius/BeerStop/blob/main/public/img/documentation/drinking%20game%20%E2%80%93%203.jpg)
 ![](https://github.com/InjuMichorius/BeerStop/blob/main/public/img/documentation/drinking%20game%20%E2%80%93%204.jpg)
 ![](https://github.com/InjuMichorius/BeerStop/blob/main/public/img/documentation/drinking%20game%20%E2%80%93%205.jpg)
-![](https://github.com/InjuMichorius/BeerStop/blob/main/public/img/documentation/drinking%20game%20%E2%80%93%206.jpg)
 ![](https://github.com/InjuMichorius/BeerStop/blob/main/public/img/documentation/drinking%20game%20%E2%80%93%207.jpg)
 ![](https://github.com/InjuMichorius/BeerStop/blob/main/public/img/documentation/drinking%20game%20%E2%80%93%208.jpg)
